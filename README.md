@@ -32,27 +32,6 @@ Model pipelines: BART-MNLI for stance, DistilBERT fine-tuned on SST-2 for sentim
 Highlighting: Regex-based annotation
 Architecture: Modular Python package layout
 
-Project Structure
-biassed-news-detector/
-├── README.md
-├── requirements.txt
-├── .gitignore
-│
-├── app/
-│ ├── app.py
-│ └── init.py
-│
-├── src/
-│ ├── scoring.py
-│ ├── pipelines.py
-│ ├── patterns.py
-│ └── init.py
-│
-├── utils/
-  ├── readability.py
-  ├── text_utils.py
-  └── init.py
-
 Installation
 Clone the repository:
 
