@@ -2,8 +2,28 @@ CLICKBAIT_PATTERNS = [
     r"\b(?:you won't believe|shocking|mind[- ]?blowing|jaw[- ]?dropping|top \d+|what happens next"
     r"|secrets? (?:revealed|exposed)|unbelievable|insane|ultimate guide|everything you need to know"
     r"|this will change your life|literally|incredible|amazing|crazy|must see|epic|game[- ]?changer"
-    r"|exclusive reveal)\b"
+    r"|exclusive reveal"
+    r"|breaking|breaking news|developing story|live updates|latest update|exclusive report"
+    r"|major warning|official warning|experts warn|authorities warn|govt warns"
+    r"|crisis deepens|chaos erupts|tensions rise|on high alert|state of emergency"
+    r"|shocking report|new findings|new evidence|new study reveals|report reveals"
+    r"|raises serious questions|sparks outrage|sparks controversy|criticized heavily"
+    r"|what this means for you|here’s what you need to know|impact on citizens"
+    r"|historic move|unprecedented|dramatic shift|major breakthrough|game-changing policy"
+    r"|leaked documents|leaked report|leaked details|classified information"
+    r"|political storm|faces backlash|faces scrutiny|under fire"
+    r"|massive hike|price surge|economic slowdown|market crash|recession fears"
+    r"|health alert|new symptoms|new variant|cases surge|infection spike"
+    r"|fails to respond|refuses to comment|silent on issue"
+    r"|public outcry|nation reacts|social media explodes|viral debate"
+    r"|top officials involved|govt under pressure|key revelations"
+    r"|threat level raised|security tightened|investigation launched"
+    r"|deadly incident|fatal crash|massive explosion|disaster strikes"
+    r"|major update expected|decision later today|announcement likely"
+    r"|experts stunned|analysts shocked|unexpected twist"
+    r")\b"
 ]
+
 
 LOADED_LANGUAGE = [
     "outrage", "disaster", "corrupt", "traitor", "evil", "fake", "propaganda",
