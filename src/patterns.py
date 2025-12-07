@@ -31,7 +31,44 @@ LOADED_LANGUAGE = [
     "scandal", "illegitimate", "heroic", "glorious", "crisis", "unethical",
     "manipulative", "oppressive", "tyranny", "unlawful", "catastrophe", "threat",
     "outrageous", "betrayal", "controversial", "destructive", "fraud", "conspiracy",
-    "exploit", "unprecedented"
+    "exploit", "unprecedented",
+
+    #negative/fear/anger
+    "chaos", "collapse", "violent", "alarming", "disturbing", "threatening",
+    "explosive", "shocking", "erupt", "turmoil", "backlash", "meltdown",
+    "brutal", "devastating", "fail", "botched", "reckless", "disastrous",
+    "abuse", "oppress", "targeted", "suppressed", "silenced", "smeared",
+    "weaponized", "escalation", "aggression", "hostile", "blunder",
+    "corruption", "cover-up", "rigged", "dictatorial", "fearmongering",
+    "doomsday", "panic", "vulnerable", "collapse", "infamous"
+
+    #positive/praise/glorification
+    "remarkable", "extraordinary", "inspiring", "visionary", "revolutionary",
+    "groundbreaking", "unbeatable", "unified", "prosperous", "trailblazing",
+    "historic", "transformative", "resilient", "courageous", "legendary",
+    "commendable", "unwavering", "paramount", "admirable"
+
+    #political/ideological/trigger words
+    "leftist", "right-wing", "ultra-left", "ultra-right", "hardline",
+    "nationalist", "globalist", "elitist", "populist", "marxist", "capitalist",
+    "authoritarian", "fascist", "communal", "polarizing", "divisive",
+    "liberal agenda", "conservative agenda", "regime", "deep state"
+
+    #Economical/Business/Sensational Words
+    "market crash", "skyrocket", "plummet", "inflation-hit", "record-breaking",
+    "unaffordable", "unsustainable", "crippling", "massive losses",
+    "economic shock", "money-laundering", "tax evasion"
+
+    #Crime Security Loaded Terms
+    "notorious", "mastermind", "gang-operated", "terror-linked",
+    "heinous", "barbaric", "massive crackdown", "underworld",
+    "illegal syndicate", "security breach", "breached", "radicalized",
+    "rogue", "lawless", "suspected", "alleged"
+
+    #International/War Conflict Tone Setters
+    "invasion", "seized", "occupied", "uprising", "civil unrest",
+    "militarized", "strike back", "counter-offensive", "provocation",
+    "ceasefire violation", "tensions rise", "hostilities renew"
 ]
 
 HEDGE_WORDS = [
