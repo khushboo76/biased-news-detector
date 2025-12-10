@@ -72,9 +72,18 @@ LOADED_LANGUAGE = [
 ]
 
 HEDGE_WORDS = [
-    "allegedly", "reportedly", "claims", "could", "might", "unconfirmed", "sources say",
-    "possibly", "appears to", "seems", "tends to", "arguably", "potentially", "likely", "suggests"
+    "allegedly", "reportedly", "claims", "could", "might", "unconfirmed",
+    "sources say", "possibly", "appears to", "seems", "tends to", "arguably",
+    "potentially", "likely", "suggests",
+
+    #vague attribution
+    "as per sources", "according to sources", "top sources say", "as per reports", "according to police sources", "initial reports", "early reports",
+    "as per officials","unverified","believed to be","suspected","hinted","indicated","speculated","rumoured","buzz is that","word is that",
+    "insiders say","inputs suggest","reports suggest","media reports say","circulating reports","allegations", "apparently", "it is said that",
+    "it is being said", "it is understood", "sources indicate", "suggestions are that", "highly placed sources", "sources claimed",
+    "sources revealed", "sources hinted", "reports claimed", "reports alleged", "it appears", "it seems like"
 ]
+
 
 HYPERBOLE = [
     "always", "never", "everyone", "no one", "all", "none", "every", "nobody",
