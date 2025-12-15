@@ -76,12 +76,76 @@ HEDGE_WORDS = [
     "sources say", "possibly", "appears to", "seems", "tends to", "arguably",
     "potentially", "likely", "suggests",
 
-    #vague attribution
-    "as per sources", "according to sources", "top sources say", "as per reports", "according to police sources", "initial reports", "early reports",
-    "as per officials","unverified","believed to be","suspected","hinted","indicated","speculated","rumoured","buzz is that","word is that",
-    "insiders say","inputs suggest","reports suggest","media reports say","circulating reports","allegations", "apparently", "it is said that",
-    "it is being said", "it is understood", "sources indicate", "suggestions are that", "highly placed sources", "sources claimed",
-    "sources revealed", "sources hinted", "reports claimed", "reports alleged", "it appears", "it seems like"
+    # vague attribution
+    "as per sources", "according to sources", "top sources say",
+    "as per reports", "according to police sources", "initial reports",
+    "early reports", "as per officials", "unverified", "believed to be",
+    "suspected", "hinted", "indicated", "speculated", "rumoured",
+    "buzz is that", "word is that", "insiders say", "inputs suggest",
+    "reports suggest", "media reports say", "circulating reports",
+    "allegations", "apparently", "it is said that", "it is being said",
+    "it is understood", "sources indicate", "suggestions are that",
+    "highly placed sources", "sources claimed", "sources revealed",
+    "sources hinted", "reports claimed", "reports alleged", "it appears",
+    "it seems like",
+
+    # --- Added Indian newsroom phrases ---
+    "as per police", "police said", "police sources said",
+    "according to senior officials", "according to eyewitnesses",
+    "eyewitnesses say", "locals say", "locals claimed",
+    "villagers say", "locals alleged",
+
+    "inputs received", "intel suggests", "intelligence inputs say",
+    "officials say", "officials claimed", "officials hinted",
+    "official sources", "government sources say", "agency sources say",
+
+    "reports have emerged", "reports indicate", "reports are coming in",
+    "information received", "details awaited", "more details awaited",
+    "probe underway", "investigation underway", "probe likely",
+    "it is learnt", "it has emerged", "preliminary information",
+    "preliminary probe suggests", "early indications", "initial findings",
+
+    "according to unconfirmed reports", "as per initial investigation",
+    "initial probe suggests", "preliminary reports say",
+    "police are verifying", "verification underway",
+
+    "sources within the party say", "party insiders say",
+    "government insiders say", "bureaucratic sources say",
+    "ministry sources say", "department sources say",
+
+    "TV reports suggest", "TV channels reported",
+    "media has learnt", "news has surfaced", "social media claims",
+    "viral posts claim", "posts circulating online say",
+    "internet is abuzz that",
+
+    # Hindi-English newsroom hedges
+    "kaha ja raha hai", "bataya ja raha hai", "suchna mili hai",
+    "khabar hai ki", "samne aa raha hai", "samne aayi jaankari ke mutabik",
+    "prathmik jaankari ke mutabik", "zaraye ke mutabik",
+    "सूत्रों के मुताबिक", "जांच जारी है",
+    "प्रारंभिक रिपोर्ट्स के अनुसार",
+
+    # more vague attribution
+    "allegedly involved", "said to be", "thought to be",
+    "believed to have", "unverified claims", "rumblings suggest",
+    "circulating rumours", "grapevine says", "indications are that",
+    "sources in the know say", "internal sources say",
+    "sources familiar with the matter say",
+
+    # political hedging
+    "party sources", "political observers say",
+    "analysts believe", "experts say", "experts suggest",
+    "commentators say", "think tanks claim",
+
+    # police/crime desk style
+    "investigators suspect", "officers believe", "probe teams say",
+    "CID sources say", "CBI sources say", "ED sources say",
+    "NIA sources say",
+
+    # TV debate / sensational lines
+    "big claim", "major claim", "unverified footage",
+    "viral but unverified", "viral yet unconfirmed",
+    "what appears to be", "what seems like",
 ]
 
 
