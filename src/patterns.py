@@ -118,12 +118,6 @@ HEDGE_WORDS = [
     "viral posts claim", "posts circulating online say",
     "internet is abuzz that",
 
-    # Hindi-English newsroom hedges
-    "kaha ja raha hai", "bataya ja raha hai", "suchna mili hai",
-    "khabar hai ki", "samne aa raha hai", "samne aayi jaankari ke mutabik",
-    "prathmik jaankari ke mutabik", "zaraye ke mutabik",
-    "सूत्रों के मुताबिक", "जांच जारी है",
-    "प्रारंभिक रिपोर्ट्स के अनुसार",
 
     # more vague attribution
     "allegedly involved", "said to be", "thought to be",
