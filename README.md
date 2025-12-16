@@ -27,9 +27,7 @@ Dark theme for easier reading
 Tech Stack
 Frontend: Streamlit
 ML/NLP: Hugging Face Transformers, Regex, NLTK
-Backend logic: Python modules (src/, utils/)
 Model pipelines: BART-MNLI for stance, DistilBERT fine-tuned on SST-2 for sentiment
-Highlighting: Regex-based annotation
 Architecture: Modular Python package layout
 
 Installation
