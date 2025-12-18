@@ -144,10 +144,49 @@ HEDGE_WORDS = [
 
 
 HYPERBOLE = [
+    # Absolutes
     "always", "never", "everyone", "no one", "all", "none", "every", "nobody",
-    "everything", "unprecedented", "once-in-a-lifetime", "revolutionary", "massive",
-    "dramatic", "extreme", "radical", "game[- ]?changer", "mind[- ]?blowing", "insane",
-    "life[- ]?changing", "staggering", "catastrophic", "legendary", "ultimate"
+    "everything", "nothing", "entire", "complete", "total", "absolute",
+
+    # Scale & magnitude 
+    "massive", "huge", "giant", "mega", "historic", "unprecedented",
+    "record[- ]?breaking", "largest[- ]?ever", "biggest[- ]?ever",
+    "smallest[- ]?ever", "landmark", "watershed",
+
+    # Sensational adjectives
+    "shocking", "stunning", "explosive", "sensational", "dramatic",
+    "jaw[- ]?dropping", "mind[- ]?blowing", "earth[- ]?shaking",
+    "bombshell", "insane", "crazy", "wild",
+
+    # Political / nationalistic hyperbole
+    "anti[- ]?national", "nation[- ]?shaking", "threat[- ]?to[- ]?democracy",
+    "betrayal[- ]?of[- ]?the[- ]?nation", "attack[- ]?on[- ]?India",
+    "enemy[- ]?of[- ]?the[- ]?state", "national[- ]?interest",
+    "patriotic", "anti[- ]?India",
+
+    # Crisis framing
+    "crisis", "emergency", "catastrophic", "disaster",
+    "collapse", "meltdown", "chaos", "turmoil", "panic",
+    "breaking[- ]?point",
+
+    # Reform / change hype
+    "game[- ]?changer", "revolutionary", "radical",
+    "transformational", "life[- ]?changing",
+    "historic[- ]?reform", "new[- ]?era", "turning[- ]?point",
+
+    # Moral outrage / emotional pull
+    "outrage", "furious", "angered", "slammed",
+    "blasted", "lashed[- ]?out", "sparks[- ]?row",
+    "political[- ]?storm",
+
+    # Frequency exaggeration
+    "everyday", "constantly", "non[- ]?stop", "again[- ]?and[- ]?again",
+    "repeatedly",
+
+    # TV debate / clickbait classics
+    "truth[- ]?exposed", "reality[- ]?check", "full[- ]?story",
+    "what[- ]?they[- ]?don’t[- ]?want[- ]?you[- ]?to[- ]?know",
+    "exclusive", "big[- ]?reveal", "inside[- ]?story"
 ]
 
 BIAS_LABELS = ["neutral/objective", "opinionated", "sensational", "partisan-left", "partisan-right"]
