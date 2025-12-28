@@ -54,7 +54,7 @@ with st.sidebar:
 - Readability penalty (5%)
 """)
     st.markdown("---")
-    sample = st.checkbox("Use sample")
+    sample = st.checkbox("Use sample news")
 
 # Sample input
 default_text = """The ruling party's recent policy move has sparked outrage across the country, 
