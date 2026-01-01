@@ -43,7 +43,7 @@ zshot, sent = load_pipelines()
 
 # Sidebar
 with st.sidebar:
-    st.header("📌 Options")
+    st.header("📌")
     st.markdown("""
 **Biasiness (0–100)** combines multiple signals:
 - Zero-shot stance (50%)
