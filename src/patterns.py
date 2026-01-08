@@ -189,4 +189,14 @@ HYPERBOLE = [
     "exclusive", "big[- ]?reveal", "inside[- ]?story"
 ]
 
-BIAS_LABELS = ["neutral", "opinionated", "sensational", "partisan-left", "partisan-right"]
+BIAS_LABELS = [
+    "neutral",
+    "opinionated",
+    "sensational",
+    "partisan-left",
+    "partisan-right",
+    "misleading",
+    "fear-mongering",
+    "propaganda"
+]
+
